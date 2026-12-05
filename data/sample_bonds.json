@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-12-04T17:00:00+05:30",
+  "bonds": [
+    {"bond_id": "GSEC-7.10-2034", "coupon_type": "FIXED", "issue_date": "2024-04-08", "maturity_date": "2034-04-08",
+     "coupon_rate": 0.0710, "frequency": 2, "day_count": "30/360", "business_day_convention": "FOLLOWING", "end_of_month": false},
+    {"bond_id": "NCD-8.75-2029", "coupon_type": "FIXED", "issue_date": "2024-03-15", "maturity_date": "2029-03-15",
+     "coupon_rate": 0.0875, "frequency": 1, "day_count": "ACT/365F", "business_day_convention": "MODIFIED_FOLLOWING",
+     "holidays": ["2027-03-15"]},
+    {"bond_id": "EOM-4.25-2035", "coupon_type": "FIXED", "issue_date": "2025-08-31", "maturity_date": "2035-08-31",
+     "coupon_rate": 0.0425, "frequency": 2, "day_count": "ACT/ACT-ICMA", "end_of_month": true},
+    {"bond_id": "LONGSTUB-7.40-2031", "coupon_type": "FIXED", "issue_date": "2025-11-20", "first_coupon_date": "2026-06-30",
+     "maturity_date": "2031-12-31", "coupon_rate": 0.0740, "frequency": 2, "day_count": "ACT/ACT-ICMA", "end_of_month": true,
+     "discount_curve_id": "INR-GSEC", "z_spread": 0.0120},
+    {"bond_id": "TBILL-364D-2027", "coupon_type": "ZERO", "issue_date": "2026-09-10", "maturity_date": "2027-09-09",
+     "frequency": 1, "day_count": "ACT/365F"},
+    {"bond_id": "FRN-MIBOR-2030", "coupon_type": "FLOATING", "issue_date": "2025-01-15", "maturity_date": "2030-01-15",
+     "frequency": 4, "day_count": "ACT/365F", "business_day_convention": "MODIFIED_FOLLOWING", "end_of_month": false,
+     "index_curve_id": "INR-MIBOR", "quoted_margin": 0.0085, "discount_curve_id": "INR-GSEC", "z_spread": 0.0050},
+    {"bond_id": "EUR-0.10-2031", "coupon_type": "FIXED", "issue_date": "2021-02-15", "maturity_date": "2031-02-15",
+     "coupon_rate": 0.0010, "frequency": 1, "day_count": "ACT/ACT-ICMA", "settlement_days": 2},
+    {"bond_id": "LEAP-6.00-2032", "coupon_type": "FIXED", "issue_date": "2024-02-29", "maturity_date": "2032-02-29",
+     "coupon_rate": 0.0600, "frequency": 2, "day_count": "30E/360-ISDA", "end_of_month": true},
+    {"bond_id": "ORPHAN-9.00-2028", "coupon_type": "FIXED", "issue_date": "2023-06-01", "maturity_date": "2028-06-01",
+     "coupon_rate": 0.0900, "frequency": 2, "day_count": "ACT/365F"},
+    {"bond_id": "BAD-DATES", "coupon_type": "FIXED", "issue_date": "2030-01-01", "maturity_date": "2029-01-01",
+     "coupon_rate": 0.05, "frequency": 2},
+    {"bond_id": "BAD-FIELDS", "coupon_type": "FIXED", "issue_date": "2025-01-01", "maturity_date": "2029-01-01",
+     "coupon_rate": "abc", "frequency": 3, "colour": "blue"}
+  ]
+}
