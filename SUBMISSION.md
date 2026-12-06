@@ -1,8 +1,8 @@
 **Problem Number & Title:** Problem 1 - High-Precision Bond Pricing Engine
-**Candidate Name:** [Full Name]
-**Institution & Roll Identifier:** VIT-AP University | [Roll Number]
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**Candidate Name:** Akash Pandey
+**Institution & Roll Identifier:** VIT-AP University | 23BCE8752
+**GitHub Repository Link:** https://github.com/AKASH1904-PANDEY/bond-pricing-engine.git
+**Target Commit Hash:** a7c7871
 
 ## 1. Problem Definition
 Price a mixed bond book deterministically from noisy market data. The engine returns clean, dirty, accrued, YTM, duration, convexity and elasticity. It must have no float drift, and no single bad input may abort the batch.
